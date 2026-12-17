@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VehicleFeed>
+  <Vehicle>
+    <Id>V-100124</Id>
+    <VIN>1FA6P8CF0H5XXXXXX</VIN>
+    <Year>2022</Year>
+    <Make>Ford</Make>
+    <Model>Mustang</Model>
+    <Trim>GT Premium</Trim>
+    <BodyType>Coupe</BodyType>
+    <Mileage>15420</Mileage>
+    <FuelType>Gasoline</FuelType>
+    <Transmission>Manual</Transmission>
+    <Equipment>Aire acondicionado, navegador, cámara trasera, asientos de cuero</Equipment>
+    <Price>38500.00</Price>
+    <Currency>USD</Currency>
+    <Availability>true</Availability>
+    <ImageURLs>
+      <ImageURL>img/mustang-1.jpg</ImageURL>
+      <ImageURL>img/mustang-2.jpg</ImageURL>
+    </ImageURLs>
+  </Vehicle>
+  <Vehicle>
+    <Id>V-100125</Id>
+    <VIN>WVWZZZ1KZ9WXXXXXX</VIN>
+    <Year>2023</Year>
+    <Make>Volkswagen</Make>
+    <Model>Golf</Model>
+    <Trim>GTI</Trim>
+    <BodyType>Hatchback</BodyType>
+    <Mileage>50000</Mileage>
+    <FuelType>Gasoline</FuelType>
+    <Transmission>Automatic</Transmission>
+    <Equipment>Climatizador, control de crucero, sensores de aparcamiento, Apple CarPlay</Equipment>
+    <Price>40000.00</Price>
+    <Currency>EUR</Currency>
+    <Availability>true</Availability>
+    <ImageURLs>
+      <ImageURL>img/golf-1.jpg</ImageURL>
+      <ImageURL>img/golf-2.jpg</ImageURL>
+    </ImageURLs>
+  </Vehicle>
+</VehicleFeed>

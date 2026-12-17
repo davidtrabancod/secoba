@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+    <!-- Root element for the feed -->
+    <xs:element name="VehicleFeed">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="Vehicle" maxOccurs="unbounded" minOccurs="0">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <!-- Core Identification -->
+                            <xs:element name="Id" type="xs:string"/>
+                            <xs:element name="VIN" type="xs:string" minOccurs="0"/>
+                            <!-- Vehicle Details -->
+                            <xs:element name="Year" type="xs:gYear"/>
+                            <xs:element name="Make" type="xs:string"/>
+                            <xs:element name="Model" type="xs:string"/>
+                            <xs:element name="Trim" type="xs:string" minOccurs="0"/>
+                            <xs:element name="BodyType" type="xs:string" minOccurs="0"/>
+                            <!-- Specifications & Condition -->
+                            <xs:element name="Mileage" type="xs:nonNegativeInteger"/>
+                            <xs:element name="FuelType">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:enumeration value="Gasoline"/>
+                                        <xs:enumeration value="Diesel"/>
+                                        <xs:enumeration value="Electric"/>
+                                        <xs:enumeration value="Hybrid"/>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <xs:element name="Transmission" type="xs:string" minOccurs="0"/>
+                            <xs:element name="Equipment" type="xs:string" minOccurs="0"/>
+                            <!-- Pricing & Availability -->
+                            <xs:element name="Price" type="xs:decimal"/>
+                            <xs:element name="Currency" type="xs:string" default="USD"/>
+                            <xs:element name="Availability" type="xs:boolean" default="true"/>
+                            <!-- Media Links -->
+                            <xs:element name="ImageURLs" minOccurs="0">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="ImageURL" type="xs:anyURI" maxOccurs="unbounded"/>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

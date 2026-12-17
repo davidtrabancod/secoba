@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de vehículos clasificado por tipo: turismos, SUVs, motos y caravanas.">
+  <title>Catálogo - AutoPlaza</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">AUTOPLAZA</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="catalogo.html">Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link" href="importar.php">Importar XML</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            <li class="nav-item"><a class="nav-link" href="ayuda.html">Atención al cliente</a></li>
+            <li class="nav-item"><a class="nav-link" href="aviso_legal.html">Aviso legal</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-4">
+    <h1 class="h2 mb-3">Catálogo de vehículos</h1>
+
+    <ul class="nav nav-pills mb-4">
+      <li class="nav-item"><a class="nav-link" href="#turismos">Turismos</a></li>
+      <li class="nav-item"><a class="nav-link" href="#suvs">SUVs</a></li>
+      <li class="nav-item"><a class="nav-link" href="#motos">Motos</a></li>
+      <li class="nav-item"><a class="nav-link" href="#caravanas">Caravanas</a></li>
+      <li class="nav-item"><a class="nav-link" href="#importados">Importados</a></li>
+    </ul>
+
+    <section id="turismos" class="mb-5">
+      <h2 class="h4 mb-3">Turismos</h2>
+      <div class="row row-cols-1 row-cols-md-2 g-3">
+        <div class="col">
+          <div class="card h-100">
+            <img src="img/turismo-compacto.jpg" class="card-img-top" alt="Peugeot 308 verde" width="800" height="500">
+            <div class="card-body">
+              <h3 class="h5 card-title">Peugeot 308 1.2 PureTech</h3>
+              <p class="card-text">Año 2023 · 18.000 km · Manual · Gasolina</p>
+              <p class="fw-bold">19.900 €</p>
+              <a href="contacto.html" class="btn btn-outline-primary btn-sm">Pedir información</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="img/turismo-berlina.jpg" class="card-img-top" alt="Škoda Octavia" width="800" height="500">
+            <div class="card-body">
+              <h3 class="h5 card-title">Škoda Octavia 2.0 TDI</h3>
+              <p class="card-text">Año 2021 · 45.000 km · Automático · Diésel</p>
+              <p class="fw-bold">22.500 €</p>
+              <a href="contacto.html" class="btn btn-outline-primary btn-sm">Pedir información</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="suvs" class="mb-5">
+      <h2 class="h4 mb-3">SUVs</h2>
+      <div class="row row-cols-1 row-cols-md-2 g-3">
+        <div class="col">
+          <div class="card h-100">
+            <img src="img/suv-familiar.jpg" class="card-img-top" alt="Škoda Kodiaq blanco" width="800" height="500">
+            <div class="card-body">
+              <h3 class="h5 card-title">Škoda Kodiaq 2.0 TDI</h3>
+              <p class="card-text">Año 2022 · 38.000 km · Automático · Diésel</p>
+              <p class="fw-bold">34.900 €</p>
+              <a href="contacto.html" class="btn btn-outline-primary btn-sm">Pedir información</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="img/suv-electrico.jpg" class="card-img-top" alt="Opel Mokka-e" width="800" height="500">
+            <div class="card-body">
+              <h3 class="h5 card-title">Opel Mokka-e</h3>
+              <p class="card-text">Año 2022 · 21.000 km · Automático · Eléctrico</p>
+              <p class="fw-bold">24.900 €</p>
+              <a href="contacto.html" class="btn btn-outline-primary btn-sm">Pedir información</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="motos" class="mb-5">
+      <h2 class="h4 mb-3">Motos</h2>
+      <div class="row row-cols-1 row-cols-md-2 g-3">
+        <div class="col">
+          <div class="card h-100">
+            <img src="img/moto-naked.jpg" class="card-img-top" alt="Moto naked Cyclone" width="800" height="500">
+            <div class="card-body">
+              <h3 class="h5 card-title">Moto naked Cyclone</h3>
+              <p class="card-text">Año 2022 · 8.000 km · Gasolina</p>
+              <p class="fw-bold">6.900 €</p>
+              <a href="contacto.html" class="btn btn-outline-primary btn-sm">Pedir información</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="img/moto-scooter.jpg" class="card-img-top" alt="Yamaha NMAX azul" width="800" height="500">
+            <div class="card-body">
+              <h3 class="h5 card-title">Yamaha NMAX 125</h3>
+              <p class="card-text">Año 2023 · 2.500 km · Gasolina</p>
+              <p class="fw-bold">3.400 €</p>
+              <a href="contacto.html" class="btn btn-outline-primary btn-sm">Pedir información</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="caravanas" class="mb-5">
+      <h2 class="h4 mb-3">Caravanas</h2>
+      <div class="row row-cols-1 row-cols-md-2 g-3">
+        <div class="col">
+          <div class="card h-100">
+            <img src="img/caravana-ligera.jpg" class="card-img-top" alt="Caravana Caretta" width="800" height="500">
+            <div class="card-body">
+              <h3 class="h5 card-title">Caravana ligera Caretta</h3>
+              <p class="card-text">Año 2019 · Remolque ligero</p>
+              <p class="fw-bold">6.800 €</p>
+              <a href="contacto.html" class="btn btn-outline-primary btn-sm">Pedir información</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="img/caravana-familiar.jpg" class="card-img-top" alt="Autocaravana Blucamp Ocean 525" width="800" height="500">
+            <div class="card-body">
+              <h3 class="h5 card-title">Autocaravana Blucamp Ocean 525</h3>
+              <p class="card-text">Año 2021 · 42.000 km · Fiat Ducato · Diésel</p>
+              <p class="fw-bold">52.900 €</p>
+              <a href="contacto.html" class="btn btn-outline-primary btn-sm">Pedir información</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vehículos importados desde el feed XML (los enlaces los escribe importar.php) -->
+    <section id="importados" class="mb-5">
+      <h2 class="h4 mb-3">Importados desde el feed XML</h2>
+      <ul class="list-group">
+<!-- IMPORTADOS-INICIO -->
+        <li class="list-group-item"><span class="badge bg-secondary me-2">Turismos</span><a href="vehiculos/v-100124.html">Ford Mustang GT Premium (2022)</a> <span class="text-muted">- 38.500,00 USD</span></li>
+        <li class="list-group-item"><span class="badge bg-secondary me-2">Turismos</span><a href="vehiculos/v-100125.html">Volkswagen Golf GTI (2023)</a> <span class="text-muted">- 40.000,00 EUR</span></li>
+<!-- IMPORTADOS-FIN -->
+      </ul>
+    </section>
+  </main>
+
+  <footer class="bg-light border-top py-4 mt-5">
+    <div class="container">
+      <address class="text-center small mb-2">
+        <strong>AutoPlaza</strong> (proyecto educativo) · Calle Ficticia 1, 33000 Oviedo ·
+        Tel. <a href="tel:+34985000000">985 00 00 00</a> ·
+        <a href="mailto:info@autoplaza.example">info@autoplaza.example</a>
+      </address>
+      <div class="justify-content-center d-flex gap-3 small">
+        <a href="aviso_legal.html">Aviso legal</a>
+        <a href="ayuda.html">Atención al cliente</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

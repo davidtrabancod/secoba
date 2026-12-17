@@ -1,0 +1,36 @@
+/* Estilos propios del portal. El resto lo aporta Bootstrap (vendor/bootstrap). */
+
+/* Slider de la portada */
+.carousel-item img {
+  max-height: 400px;
+  object-fit: cover;
+}
+
+/* Tarjetas del catálogo: todas las fotos con la misma altura */
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Fotos de la ficha de un vehículo */
+.ficha-foto {
+  max-height: 320px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Pie de página pegado abajo en páginas cortas */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+  font-weight: bold;
+}

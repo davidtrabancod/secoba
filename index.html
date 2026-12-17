@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal educativo de compraventa de vehículos: turismos, SUVs, motos y caravanas.">
+  <title>Compraventa de Vehículos</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">AUTOPLAZA</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link" href="importar.php">Importar XML</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            <li class="nav-item"><a class="nav-link" href="ayuda.html">Atención al cliente</a></li>
+            <li class="nav-item"><a class="nav-link" href="aviso_legal.html">Aviso legal</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-4">
+    <h1 class="visually-hidden">Portal de compraventa de vehículos</h1>
+
+    <!-- Slider de promociones, nuevos lanzamientos y ofertas -->
+    <section aria-label="Promociones y novedades" class="mb-5">
+      <div id="sliderVehiculos" class="carousel slide rounded overflow-hidden shadow-sm" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#sliderVehiculos" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#sliderVehiculos" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#sliderVehiculos" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/slider-turismos.jpg" class="d-block w-100" alt="Oferta especial en turismos" width="1200" height="400">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-3">
+              <h2 class="h4">Ofertas en turismos</h2>
+              <p>Vehículos revisados por profesionales y garantizados.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/slider-novedades.jpg" class="d-block w-100" alt="Ford Mustang blanco" width="1200" height="400">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-3">
+              <h2 class="h4">Nuevos lanzamientos</h2>
+              <p>Descubre los modelos recién llegados, listos para entrega inmediata.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/slider-todo.jpg" class="d-block w-100" alt="Coches, motos y caravanas" width="1200" height="400">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-3">
+              <h2 class="h4">Coches, motos y caravanas</h2>
+              <p>Todo lo que te puedas imaginar lo encontrarás aquí. Explora el catálogo completo.</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#sliderVehiculos" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#sliderVehiculos" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Categorías principales -->
+    <section class="mb-5">
+      <h2 class="h4 mb-3">Explorar por categoría</h2>
+      <div class="row g-3">
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">Turismos</h3>
+              <p class="card-text">Berlinas, compactos y coupés para uso diario o viajes.</p>
+              <a href="catalogo.html#turismos" class="btn btn-primary btn-sm">Ver turismos</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">SUVs</h3>
+              <p class="card-text">Espacio, visibilidad y versatilidad para todo tipo de rutas.</p>
+              <a href="catalogo.html#suvs" class="btn btn-primary btn-sm">Ver SUVs</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">Motos</h3>
+              <p class="card-text">Opciones ágiles para ciudad y carretera.</p>
+              <a href="catalogo.html#motos" class="btn btn-primary btn-sm">Ver motos</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">Caravanas</h3>
+              <p class="card-text">Vehículos preparados para escapadas y viajes largos.</p>
+              <a href="catalogo.html#caravanas" class="btn btn-primary btn-sm">Ver caravanas</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vehículos importados desde el feed XML (los enlaces los escribe importar.php) -->
+    <section class="mb-5">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="h4 mb-0">Vehículos importados recientemente</h2>
+        <a href="importar.php" class="btn btn-outline-primary btn-sm">Importar feed XML</a>
+      </div>
+      <ul class="list-group">
+<!-- IMPORTADOS-INICIO -->
+        <li class="list-group-item"><a href="vehiculos/v-100124.html">Ford Mustang GT Premium (2022)</a> <span class="text-muted">- 38.500,00 USD</span></li>
+        <li class="list-group-item"><a href="vehiculos/v-100125.html">Volkswagen Golf GTI (2023)</a> <span class="text-muted">- 40.000,00 EUR</span></li>
+<!-- IMPORTADOS-FIN -->
+      </ul>
+    </section>
+  </main>
+
+  <footer class="bg-light border-top py-4 mt-5">
+    <div class="container">
+      <address class="text-center small mb-2">
+        <strong>AutoPlaza</strong> (proyecto educativo) · Calle Ficticia 1, 33000 Oviedo ·
+        Tel. <a href="tel:+34985000000">985 00 00 00</a> ·
+        <a href="mailto:info@autoplaza.example">info@autoplaza.example</a>
+      </address>
+      <div class="justify-content-center d-flex gap-3 small">
+        <a href="aviso_legal.html">Aviso legal</a>
+        <a href="ayuda.html">Atención al cliente</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
